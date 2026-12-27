@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Akshay B · akib05</title>
+    <meta
+      name="description"
+      content="Akshay B (@akib05) — tech enthusiast and builder in Atlanta, GA. AWS cloud platforms, AI agents, MCP servers, and co-creator of Body Trainer."
+    />
+    <meta name="author" content="Akshay B" />
+    <meta name="theme-color" content="#0F172A" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://akib05.github.io/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Akshay B · akib05" />
+    <meta
+      property="og:description"
+      content="Tech enthusiast & builder — AWS cloud platforms, AI agents, MCP servers, and co-creator of Body Trainer (bodytrainer.app)."
+    />
+    <meta property="og:url" content="https://akib05.github.io/" />
+    <meta property="og:image" content="https://akib05.github.io/assets/ab-avatar.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Akshay B · akib05" />
+    <meta
+      name="twitter:description"
+      content="Tech enthusiast & builder — AWS cloud platforms, AI agents, MCP servers, and co-creator of Body Trainer (bodytrainer.app)."
+    />
+    <meta name="twitter:image" content="https://akib05.github.io/assets/ab-avatar.jpg" />
+
+    <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme =
+            stored ||
+            (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="Akshay B, home">
+          <img src="assets/ab-avatar.jpg" alt="" width="40" height="40" />
+          <span class="brand-text">
+            <strong>Akshay B</strong>
+            <span>@akib05</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#writing">Writing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="icon-btn theme-toggle"
+            type="button"
+            id="theme-toggle"
+            aria-label="Switch to light mode"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <path
+                d="M12 3v2.2M12 18.8V21M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M3 12h2.2M18.8 12H21M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M16.5 13.2A6.4 6.4 0 0 1 10.8 5a6.6 6.6 0 1 0 5.7 8.2Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <button
+            class="icon-btn nav-toggle"
+            type="button"
+            id="nav-toggle"
+            aria-controls="site-nav"
+            aria-expanded="false"
+            aria-label="Open menu"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">Personal site · Portfolio</p>
+          <h1>Akshay B</h1>
+          <p class="meta-line">
+            <a href="https://github.com/akib05">@akib05</a>
+            <span aria-hidden="true">·</span>
+            <span>Atlanta, GA</span>
+          </p>
+          <p class="tagline">
+            Tech enthusiast &amp; builder — AWS cloud platforms, AI agents, MCP servers, and
+            co-creator of Body Trainer (bodytrainer.app).
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">View work</a>
+            <a class="btn btn-ghost" href="https://bodytrainer.app">Body Trainer</a>
+            <a class="btn btn-ghost" href="mailto:akshaybala05@gmail.com">Email</a>
+          </div>
+          <ul class="social-row">
+            <li>
+              <a href="https://github.com/akib05">GitHub</a>
+            </li>
+            <li>
+              <a href="https://dev.to/akib05">dev.to</a>
+            </li>
+            <li>
+              <a href="https://bsky.app/profile/akib05.bsky.social">Bluesky</a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/akshaybala/">LinkedIn</a>
+            </li>
+            <li>
+              <a href="mailto:akshaybala05@gmail.com">akshaybala05@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+        <figure class="hero-avatar">
+          <img
+            src="assets/ab-avatar.jpg"
+            alt="Akshay B monogram: interlocking A and B"
+            width="320"
+            height="320"
+          />
+        </figure>
+      </section>
+
+      <section class="section wrap" id="work">
+        <div class="section-head">
+          <p class="eyebrow">01 — Portfolio</p>
+          <h2>Featured work</h2>
+          <p>Selected builds across product, AI infrastructure, and enterprise platforms.</p>
+        </div>
+
+        <article class="card card-featured">
+          <div class="card-kicker">
+            <span class="pill">Live</span>
+            <span>May 2026 – Present</span>
+          </div>
+          <h3>
+            <a href="https://bodytrainer.app">Body Trainer</a>
+          </h3>
+          <p class="card-lead">bodytrainer.app</p>
+          <p>
+            Live production AI fitness SaaS co-built with a colleague. Meal logging via text,
+            photos, and barcodes with OpenAI estimates, meal plans, and coaching; OAuth-secured
+            remote MCP server for Claude and ChatGPT; automated GitHub Actions CI/CD deploying to
+            AWS SAM, S3, and CloudFront.
+          </p>
+          <ul class="stack" aria-label="Body Trainer stack">
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>AWS Lambda</li>
+            <li>DynamoDB</li>
+            <li>Cognito</li>
+            <li>GitHub Actions</li>
+            <li>OpenAI</li>
+            <li>MCP</li>
+          </ul>
+        </article>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-kicker">
+              <span>Personal infrastructure</span>
+            </div>
+            <h3>AI Agents, MCP Servers &amp; Self-Hosted Stack</h3>
+            <p>
+              Building personal AI agents, custom MCP servers, local LLM workflows (Ollama),
+              Matrix ChatOps, and automated cloud/homelab infrastructure.
+            </p>
+            <ul class="stack" aria-label="AI agents and self-hosted stack">
+              <li>MCP</li>
+              <li>Python</li>
+              <li>Docker</li>
+              <li>Tailscale</li>
+              <li>Ollama</li>
+              <li>Matrix</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">
+              <span>Enterprise platforms</span>
+            </div>
+            <h3>Enterprise BSS/OSS &amp; Cloud Architecture</h3>
+            <p>
+              16+ years of software engineering and 6+ years of technical leadership delivering
+              scalable Quote-to-Cash platforms, usage-based rating/billing automation,
+              microservices, and enterprise data pipelines on AWS.
+            </p>
+            <ul class="stack" aria-label="Enterprise architecture stack">
+              <li>Java</li>
+              <li>Spring</li>
+              <li>AWS</li>
+              <li>Kubernetes / EKS</li>
+              <li>Docker</li>
+              <li>DynamoDB</li>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wrap" id="about">
+        <div class="section-head">
+          <p class="eyebrow">02 — About</p>
+          <h2>About</h2>
+          <p>
+            Builder and engineering leader based in Atlanta, working across cloud platforms,
+            AI agents, and Quote-to-Cash systems.
+          </p>
+        </div>
+
+        <div class="about-copy card about-panel">
+          <div class="about-main">
+            <p>
+              I’m Akshay B, a tech enthusiast and builder. My work
+              spans AWS cloud platforms, AI agents, MCP servers, and Body Trainer, alongside
+              enterprise BSS/OSS modernization and technical leadership.
+            </p>
+            <p class="about-linkedin">
+              Full career history is on
+              <a href="https://www.linkedin.com/in/akshaybala/">LinkedIn</a>.
+            </p>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>Handle</dt>
+              <dd>@akib05</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Atlanta, GA</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>AWS, AI agents, MCP, BSS/OSS</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section wrap" id="writing">
+        <div class="section-head">
+          <p class="eyebrow">03 — Writing</p>
+          <h2>Writing &amp; updates</h2>
+          <p>Technical articles and build notes live on these profiles.</p>
+        </div>
+
+        <div class="card-grid">
+          <a class="card card-link" href="https://dev.to/akib05">
+            <p class="card-kicker">Articles</p>
+            <h3>dev.to/akib05</h3>
+            <p>Technical writing and project notes.</p>
+            <span class="card-cta">Open dev.to</span>
+          </a>
+          <a class="card card-link" href="https://bsky.app/profile/akib05.bsky.social">
+            <p class="card-kicker">Updates</p>
+            <h3>akib05.bsky.social</h3>
+            <p>Build notes and shorter updates on Bluesky.</p>
+            <span class="card-cta">Open Bluesky</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section wrap contact" id="contact">
+        <div class="contact-panel">
+          <p class="eyebrow">04 — Contact</p>
+          <h2>Get in touch</h2>
+          <p>
+            Reach me by email or LinkedIn, or follow along on GitHub, dev.to, and Bluesky.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:akshaybala05@gmail.com">akshaybala05@gmail.com</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/akshaybala/">LinkedIn</a>
+            <a class="btn btn-ghost" href="https://github.com/akib05">github.com/akib05</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© <span id="year">2026</span> Akshay B</p>
+        <ul class="social-row">
+          <li><a href="https://github.com/akib05">GitHub</a></li>
+          <li><a href="https://dev.to/akib05">dev.to</a></li>
+          <li><a href="https://bsky.app/profile/akib05.bsky.social">Bluesky</a></li>
+          <li><a href="https://www.linkedin.com/in/akshaybala/">LinkedIn</a></li>
+          <li><a href="mailto:akshaybala05@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
